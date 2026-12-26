@@ -1,0 +1,1 @@
+Upload all files to a public HTTPS host (GitHub Pages, Netlify or Render static site). Open the HTTPS URL in Android Chrome and choose Install app / Add to home screen. Local file opening does not enable PWA installation. Demo prices are fixed; no real exchange, live prices, authentication or real-money trading.
